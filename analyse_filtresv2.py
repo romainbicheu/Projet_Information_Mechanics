@@ -54,3 +54,11 @@ def plot_beta_hist(stats0, stats, N_LAYERS, name="beta_model2", titre="Modèle 2
     fig.savefig(f"figures/{name}.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
     print(f"Figure enregistrée : figures/{name}.png")
+
+def dct_energy(stats_list):
+    out = np.zeros(9)
+    for s in stats_list:
+        e = np.array([(s["dct"][i, j]**2).sum() for i, j in POS])
+        out += e / e.sum()
+    return out / len(stats_list)
+

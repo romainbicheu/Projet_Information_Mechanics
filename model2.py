@@ -10,7 +10,7 @@ from sklearn.model_selection import train_test_split
 
 import numpy as np
 
-from analyse_filtresv2 import layer_stats, plot_beta_hist
+from analyse_filtresv2 import layer_stats, plot_beta_hist, dct_energy
 from result_visualisation import printLossAcc, plot_confusion_matrix
 from weight_visualisation import getWeights, plot_filtres
 
@@ -55,7 +55,6 @@ X_test, y_test = charger("test")
 
 
 
-
 def compile_and_train_model(model, X_train, y_train, X_val, y_val, epochs=EPOCHS):
     model.compile(optimizer='adam',
                   loss='mse',
@@ -82,6 +81,7 @@ def evaluate_model(model, X_test, y_test):
     return test_loss, test_acc, err.mean(), err.median()
 
 
+
 def print_all_stats(model):
     print(f"Stats pour le modèle {model.name}:")
     stats = [layer_stats(model, l) for l in range(N_LAYERS)]  # couche 0 = 1ère couche de CNN
@@ -100,10 +100,28 @@ def plot_beta_hist_comparison(model_trained, model_untrained):
     stats_untrained = [layer_stats(model_untrained, l) for l in range(N_LAYERS)]
     plot_beta_hist(stats_untrained, stats_trained, N_LAYERS, name="beta_comparison", titre="Comparaison des β : modèle entraîné vs non entraîné")
 
-plot_filtres(model2, name="filtres_model2")
-plot_filtres(model2_untrained, name="filtres_model2_untrained")
+
+#plot_filtres(model2, name="filtres_model2")
+#plot_filtres(model2_untrained, name="filtres_model2_untrained")
+def plot_dct_energy_comparison(model1, model2):
+    stats_1 = [layer_stats(model1, l) for l in range(N_LAYERS)]
+    stats_2 = [layer_stats(model2, l) for l in range(N_LAYERS)]
+    energy_1 = dct_energy(stats_1)
+    energy_2 = dct_energy(stats_2)
+    plt.figure(figsize=(8, 4))
+    plt.bar(range(9), energy_1, alpha=0.5, label="Modèle Entrainé")
+    plt.bar(range(9), energy_2, alpha=0.5, label="Modèle Non Entrainé")
+    plt.xticks(range(9), ["dc", "c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8"])
+    plt.ylabel("Énergie DCT normalisée")
+    plt.title("Comparaison de l'énergie DCT : modèle entraîné vs non entraîné")
+    plt.legend()
+    plt.tight_layout()
+    plt.savefig("figures/dct_energy_comparison.png", dpi=150)
+    plt.close()
+    print("Figure enregistrée : figures/dct_energy_comparison.png")
+
 
 print_all_stats(model2)
 print_all_stats(model2_untrained)
-
+plot_dct_energy_comparison(model2, model2_untrained)
 plot_beta_hist_comparison(model2, model2_untrained)

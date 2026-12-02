@@ -9,7 +9,8 @@ from sklearn.model_selection import train_test_split
 import numpy as np
 
 from result_visualisation import printLossAcc, plot_confusion_matrix
-from weight_visualisation import getWeights
+from weight_visualisation import getWeights, plot_filtres
+
 
 img_height=32
 img_width = 32
@@ -17,7 +18,7 @@ dataset_directory = "dataset"
 train_directory = "dataset/train"
 val_directory = "dataset/val"
 test_directory = "dataset/test"
-EPOCHS = 3
+EPOCHS = 15
 batch_size = 32
 
 #MODEL PARAMETERS
@@ -84,7 +85,8 @@ y_pred = model1.predict(test_ds).argmax(axis=1)
 cm = confusion_matrix(y_true, y_pred)
 print(cm)
 
-plot_confusion_matrix(cm, classes=class_names, title="Confusion Matrix for Model 1")
+#plot_confusion_matrix(cm, classes=class_names, title="Confusion Matrix for Model 1")
+plot_filtres(model1, name="filtres_model1")
 
 getWeights(model1)
 
