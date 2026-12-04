@@ -1,0 +1,234 @@
+{
+  "motifs": {
+    "graines": 5,
+    "epochs": 15,
+    "precision": {
+      "moyenne": 1.0,
+      "ecart_type": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "r_O_S": {
+      "moyenne": 0.5074617880033404,
+      "ecart_type": 0.05675978482827184,
+      "min": 0.41589386353906915,
+      "max": 0.5950765238908464
+    },
+    "r_O_S_par_couche": [
+      {
+        "moyenne": 0.8495156241101839,
+        "ecart_type": 0.04668740706852458,
+        "min": 0.7625689277787023,
+        "max": 0.9006039143690183
+      },
+      {
+        "moyenne": 0.5335583182249908,
+        "ecart_type": 0.16512573450121149,
+        "min": 0.2832702368211183,
+        "max": 0.7688831939984014
+      },
+      {
+        "moyenne": 0.23200967025272096,
+        "ecart_type": 0.22880601001016126,
+        "min": -0.11055139489464408,
+        "max": 0.5763100179048943
+      }
+    ],
+    "part_meme_orientation": {
+      "barres H": {
+        "noeuds_par_couche": [
+          {
+            "moyenne": 0.9776806831359863,
+            "ecart_type": 0.03487232630344531,
+            "min": 0.9092093110084534,
+            "max": 1.0
+          },
+          {
+            "moyenne": 0.9293974757194519,
+            "ecart_type": 0.08524797151515191,
+            "min": 0.7627177834510803,
+            "max": 1.0
+          },
+          {
+            "moyenne": 0.9295353651046753,
+            "ecart_type": 0.08080242825006514,
+            "min": 0.7863149642944336,
+            "max": 1.0
+          }
+        ],
+        "aretes_par_couche": [
+          {
+            "moyenne": 0.5716648444218327,
+            "ecart_type": 0.04579512568294289,
+            "min": 0.4828930219935882,
+            "max": 0.606679732184959
+          },
+          {
+            "moyenne": 0.6811342082038919,
+            "ecart_type": 0.1422674242323538,
+            "min": 0.47686424148451306,
+            "max": 0.8701095508573073
+          }
+        ],
+        "vers_logit": {
+          "moyenne": 0.9295353770256043,
+          "ecart_type": 0.08080239081702709,
+          "min": 0.7863150835037231,
+          "max": 1.0
+        }
+      },
+      "barres V": {
+        "noeuds_par_couche": [
+          {
+            "moyenne": 0.8727295875549317,
+            "ecart_type": 0.12437755167244714,
+            "min": 0.6757470965385437,
+            "max": 1.0
+          },
+          {
+            "moyenne": 0.9363924503326416,
+            "ecart_type": 0.05937989174432709,
+            "min": 0.8376473784446716,
+            "max": 1.0
+          },
+          {
+            "moyenne": 0.999905800819397,
+            "ecart_type": 0.0001838443854673295,
+            "min": 0.9995381832122803,
+            "max": 1.0000001192092896
+          }
+        ],
+        "aretes_par_couche": [
+          {
+            "moyenne": 0.5024827296318299,
+            "ecart_type": 0.08243644333361203,
+            "min": 0.40718945949405205,
+            "max": 0.6353626844187489
+          },
+          {
+            "moyenne": 0.6627645332345555,
+            "ecart_type": 0.1715181904934338,
+            "min": 0.3855393174642256,
+            "max": 0.8813110101713344
+          }
+        ],
+        "vers_logit": {
+          "moyenne": 0.999905800819397,
+          "ecart_type": 0.0001837845004665389,
+          "min": 0.9995383024215698,
+          "max": 1.0000001192092896
+        }
+      }
+    },
+    "fourchette_part_noeuds_et_logit": [
+      0.6757470965385437,
+      1.0000001192092896
+    ]
+  },
+  "angle": {
+    "erreur_moyenne": 4.374263318053136,
+    "erreur_mediane": 2.8734068603515652,
+    "erreurs_de_sens": 0.0,
+    "filtres": [
+      {
+        "filtre": 0,
+        "pic": 135,
+        "rapport_oppose": 0.6219831705093384,
+        "orientation_poids": 173.60257496108454
+      },
+      {
+        "filtre": 1,
+        "pic": 175,
+        "rapport_oppose": 0.9817968606948853,
+        "orientation_poids": 173.09487312282587
+      },
+      {
+        "filtre": 2,
+        "pic": 135,
+        "rapport_oppose": 0.7249746918678284,
+        "orientation_poids": 172.30458483096
+      },
+      {
+        "filtre": 3,
+        "pic": 115,
+        "rapport_oppose": 0.9937196969985962,
+        "orientation_poids": 106.81740995109536
+      },
+      {
+        "filtre": 4,
+        "pic": 25,
+        "rapport_oppose": 0.9532668590545654,
+        "orientation_poids": 17.25391530170066
+      },
+      {
+        "filtre": 5,
+        "pic": 65,
+        "rapport_oppose": 0.9944537281990051,
+        "orientation_poids": 85.29926854619498
+      },
+      {
+        "filtre": 6,
+        "pic": 135,
+        "rapport_oppose": 0.6438480019569397,
+        "orientation_poids": 56.88971380349665
+      },
+      {
+        "filtre": 7,
+        "pic": 295,
+        "rapport_oppose": 0.9578776955604553,
+        "orientation_poids": 132.86632163874918
+      }
+    ],
+    "ablation": [
+      {
+        "filtre": 0,
+        "erreur_moyenne": 5.1121510156985615,
+        "erreurs_de_sens": 0.0
+      },
+      {
+        "filtre": 1,
+        "erreur_moyenne": 7.182082205692529,
+        "erreurs_de_sens": 0.0
+      },
+      {
+        "filtre": 2,
+        "erreur_moyenne": 4.767672894989649,
+        "erreurs_de_sens": 0.0
+      },
+      {
+        "filtre": 3,
+        "erreur_moyenne": 19.43925432923436,
+        "erreurs_de_sens": 0.0008333333333333334
+      },
+      {
+        "filtre": 4,
+        "erreur_moyenne": 23.707433310132025,
+        "erreurs_de_sens": 0.014166666666666666
+      },
+      {
+        "filtre": 5,
+        "erreur_moyenne": 15.613373827163974,
+        "erreurs_de_sens": 0.0
+      },
+      {
+        "filtre": 6,
+        "erreur_moyenne": 4.989059697436492,
+        "erreurs_de_sens": 0.0
+      },
+      {
+        "filtre": 7,
+        "erreur_moyenne": 7.630187329488993,
+        "erreurs_de_sens": 0.0
+      }
+    ],
+    "pire_ablation": {
+      "filtre": 4,
+      "erreur_moyenne": 23.707433310132025,
+      "erreurs_de_sens": 0.014166666666666666
+    },
+    "retournement": {
+      "decalage_median": 175.95681762695312,
+      "part_changement_de_sens": 0.9933333333333333
+    }
+  }
+}
